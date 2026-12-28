@@ -1,0 +1,26 @@
+# Tattleholm
+
+> A free daily murder mystery logic game in English and Finnish. Three new cases every day: easy, medium and hard.
+
+
+## English
+
+- [Tattleholm: Free Murder Mystery Logic Puzzles Online](https://wren-ventures-oy.github.io/mordare/): Three new murder mystery logic puzzles every day: easy, medium and hard. Fill in the grid, name the culprit and share your badge. Free, no sign-up.
+- [How to Solve Logic Grid Puzzles (With a Worked Example)](https://wren-ventures-oy.github.io/mordare/guides/how-to-solve-logic-grid-puzzles/): Learn how to solve logic grid puzzles with one small worked example: where to start, when to mark a cross or a match, and what to do when you get stuck.
+- [Logic Grid Puzzles Online: Free, Three New Every Day](https://wren-ventures-oy.github.io/mordare/guides/logic-grid-puzzles/): Free logic grid puzzles to play online, sorted from easy to hard. Every puzzle is a small mystery with one culprit. Three new ones every day.
+- [6 Free Murder Mystery Logic Games to Play Online | Tattleholm](https://wren-ventures-oy.github.io/mordare/guides/free-murder-mystery-logic-games/): Six free murder mystery games to play online, compared: which are daily, which use a logic grid and which to pick if you like the characters most.
+- [Murder Mystery and Logic Puzzle Books, Compared | Tattleholm](https://wren-ventures-oy.github.io/mordare/guides/murder-mystery-puzzle-books/): Which logic puzzle book should you buy? Murder mystery puzzle books and classic logic grids compared by number of puzzles and what you do.
+- [Free Printable Logic Puzzles for Adults: 3 Mysteries](https://wren-ventures-oy.github.io/mordare/guides/printable-logic-puzzles/): Three free printable logic puzzles for adults. Each has a short story, clues, a blank grid and one solution. Answers on a separate page.
+- [Mystery Glossary: Red Herring, Whodunit and More | Tattleholm](https://wren-ventures-oy.github.io/mordare/guides/mystery-and-logic-puzzle-glossary/): What is a red herring, a whodunit or a closed circle? Murder mystery and logic puzzle terms explained in plain words, with short examples.
+- [About Tattleholm and Your Privacy](https://wren-ventures-oy.github.io/mordare/about/): Who makes Tattleholm, how the murder mysteries are made and what the site stores in your browser.
+
+## Suomeksi
+
+- [Tattleholm: ilmainen murhamysteeripeli suomeksi](https://wren-ventures-oy.github.io/mordare/fi/): Kolme uutta murhamysteeriä joka päivä, ilmaiseksi ja suomeksi: helppo, keskitaso ja vaikea. Täytä ristikko, löydä syyllinen ja jaa merkkisi.
+- [Näin ratkaiset logiikkaristikon: ohje ja esimerkki](https://wren-ventures-oy.github.io/mordare/fi/oppaat/logiikkaristikon-ratkaiseminen/): Logiikkaristikko selitettynä pienellä esimerkillä: mistä aloitetaan, milloin merkitään rasti ja milloin osuma, ja mitä tehdään, kun jää jumiin.
+- [Logiikkapelit netissä: ilmaisia päättelytehtäviä | Tattleholm](https://wren-ventures-oy.github.io/mordare/fi/oppaat/logiikkapelit/): Ilmaisia logiikkapelejä suomeksi: murhamysteerejä ja pieniä rikoksia helposta vaikeaan. Joka päivä kolme uutta, ei tiliä.
+- [Murhamysteeripeli suomeksi: ilmaiset pelit ja lautapeli](https://wren-ventures-oy.github.io/mordare/fi/oppaat/murhamysteeripelit-suomeksi/): Mitä murhamysteeripelejä voi pelata suomeksi? Ilmaiset pelit netissä, suomenkielinen lautapeli ja vinkki siihen, mistä aloittaa.
+- [Murhamysteerikirjat suomeksi: järjestys ja valinta](https://wren-ventures-oy.github.io/mordare/fi/oppaat/murhamysteerikirjat/): Suomenkieliset murhamysteerien tehtäväkirjat: Murha!-kirjat järjestyksessä, Murdoku ja nuorten kirja. Mitä niissä tehdään ja minkä valita?
+- [Tulostettavat logiikkatehtävät aikuisille: 3 mysteeriä](https://wren-ventures-oy.github.io/mordare/fi/oppaat/tulostettavat-logiikkatehtavat/): Kolme ilmaista logiikkatehtävää aikuisille tulostettavaksi: lyhyt mysteeri, johtolangat, tyhjä ristikko ja ratkaisut omalla sivullaan.
+- [Murhamysteerisanasto: alibi, harhajohtolanka ja muut](https://wren-ventures-oy.github.io/mordare/fi/oppaat/murhamysteerisanasto/): Mitä tarkoittavat alibi, harhajohtolanka, suljettu piiri ja poissulkeminen? Murhamysteerien ja logiikkatehtävien sanat lyhyesti selitettynä.
+- [Tietoa Tattleholmista ja yksityisyydestä](https://wren-ventures-oy.github.io/mordare/fi/tietoa-pelista/): Kuka Tattleholmin tekee, miten murhamysteerit syntyvät ja mitä sivusto tallentaa selaimeesi.
